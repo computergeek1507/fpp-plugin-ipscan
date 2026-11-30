@@ -7,6 +7,43 @@
 	"srcURL": "https://github.com/computergeek1507/fpp-plugin-ipscan.git",
 	"bugURL": "https://github.com/computergeek1507/fpp-plugin-ipscan/issues",
 	"allowUpdates": 1,
+	"privacy": {
+		"summary": "Scans the address range you enter and lists the devices that answer. Results stay on this player until the next scan replaces them; nothing goes to the internet.",
+		"sends": [
+			{
+				"to": "the addresses you scan",
+				"what": "pings and TCP port checks",
+				"why": "to see which addresses answer and which ports are open",
+				"alwaysOn": false
+			},
+			{
+				"to": "http://the addresses you scan",
+				"what": "web requests asking the device what it is",
+				"why": "to identify FPP, WLED, Falcon and other controllers",
+				"alwaysOn": false
+			},
+			{
+				"to": "your network's DNS server",
+				"what": "the IP addresses being scanned",
+				"why": "to look up each device's hostname",
+				"alwaysOn": false
+			}
+		],
+		"collects": [
+			{
+				"what": "IP, hostname, MAC, vendor and device name of each device found on your network",
+				"about": "household",
+				"keptDays": null,
+				"canDelete": false,
+				"where": "plugindata/fpp-plugin-ipscan/"
+			}
+		],
+		"sensors": [],
+		"remoteAccess": "none",
+		"systemChanges": [],
+		"closedCode": false,
+		"other": "Links the scanner as the \"ipscan\" command in /usr/local/bin; uninstall removes it. Anyone who can reach this FPP's web pages can start a scan and download the results."
+	},
 	"versions": [
 		{
 			"minFPPVersion": "9.0",

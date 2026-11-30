@@ -3,12 +3,9 @@
 BASEDIR=$(cd "$(dirname "$0")/.." && pwd)
 chmod +x "$BASEDIR/scripts/ipscan.py"
 
-# Make the command line tool available as "ipscan" when we can.
-if [ -w /usr/local/bin ] || [ "$(id -u)" = "0" ]; then
-    ln -sf "$BASEDIR/scripts/ipscan.py" /usr/local/bin/ipscan
-elif command -v sudo >/dev/null 2>&1; then
-    sudo ln -sf "$BASEDIR/scripts/ipscan.py" /usr/local/bin/ipscan || true
-fi
+# Make the command line tool available as "ipscan". Install scripts run as
+# root, so no sudo is needed (FPP plugin guidelines §2.4).
+ln -sf "$BASEDIR/scripts/ipscan.py" /usr/local/bin/ipscan || true
 
 MEDIA=${MEDIADIR:-/home/fpp/media}
 mkdir -p "$MEDIA/plugindata/fpp-plugin-ipscan"
