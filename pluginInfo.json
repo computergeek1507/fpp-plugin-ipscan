@@ -6,6 +6,7 @@
 	"homeURL": "https://github.com/computergeek1507/fpp-plugin-ipscan",
 	"srcURL": "https://github.com/computergeek1507/fpp-plugin-ipscan.git",
 	"bugURL": "https://github.com/computergeek1507/fpp-plugin-ipscan/issues",
+	"releaseNotesStyle": "gitHistory",
 	"allowUpdates": 1,
 	"privacy": {
 		"summary": "Scans the address range you enter and lists the devices that answer. Results stay on this player until the next scan replaces them; nothing goes to the internet.",
