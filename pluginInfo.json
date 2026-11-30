@@ -6,6 +6,7 @@
 	"homeURL": "https://github.com/computergeek1507/fpp-plugin-ipscan",
 	"srcURL": "https://github.com/computergeek1507/fpp-plugin-ipscan.git",
 	"bugURL": "https://github.com/computergeek1507/fpp-plugin-ipscan/issues",
+	"iconURL": "https://raw.githubusercontent.com/computergeek1507/fpp-plugin-ipscan/main/icon.png",
 	"releaseNotesStyle": "gitHistory",
 	"allowUpdates": 1,
 	"privacy": {
