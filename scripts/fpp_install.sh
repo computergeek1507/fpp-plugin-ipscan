@@ -1,4 +1,5 @@
 #!/bin/bash
+set -e
 # Nothing to build: the scanner is plain Python 3 (standard library only).
 BASEDIR=$(cd "$(dirname "$0")/.." && pwd)
 chmod +x "$BASEDIR/scripts/ipscan.py"
